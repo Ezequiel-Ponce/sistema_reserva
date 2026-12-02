@@ -195,6 +195,8 @@ def actulizar_estado_espacio(codigo, nombre, tipo, capacidad, ubicacion):
         conexion.close()
 
         return actualizado
+
+    
     
 
   

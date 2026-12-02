@@ -262,7 +262,7 @@ def actualizar_espacio():
     if ubicacion == "":
         ubicacion = ubicacion_actual
 
-    actualizado = actulizar_estado_espacio(espacio[codigo], nombre, tipo, capacidad, ubicacion)
+    actualizado = actulizar_estado_espacio(espacio["codigo"], nombre, tipo, capacidad, ubicacion)
 
     print()
 

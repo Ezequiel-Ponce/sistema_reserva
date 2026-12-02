@@ -59,6 +59,8 @@ def insertar_datos_pruebas():
                 "Edificios A Nivel 4",
                 "DISPONIBLE"
             )
+
+            
         ]
 
         cursor.executemany("""
