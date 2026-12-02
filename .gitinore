@@ -1,0 +1,6 @@
+#archivos de cache de python
+
+__pycache__/
+*pyc
+*pyd
+*pyo
